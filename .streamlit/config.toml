@@ -1,0 +1,23 @@
+# Theme cho buổi trình chiếu: chữ to, tương phản rõ.
+# Streamlit đọc file này khi chạy từ thư mục DDC_DEMO_PACKAGE (run.sh đã làm vậy).
+[theme]
+base = "light"
+primaryColor = "#2E86AB"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F6FA"
+textColor = "#1B2838"
+font = "Be Vietnam Pro:https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap, sans-serif"
+baseFontSize = 19
+headingFontSizes = ["2.4rem", "1.75rem", "1.4rem", "1.2rem"]
+metricValueFontSize = "2.4rem"
+baseRadius = "0.6rem"
+borderColor = "#D5DEE8"
+dataframeHeaderBackgroundColor = "#E6EFF6"
+dataframeHeaderTextColor = "#1B2838"
+
+[theme.sidebar]
+backgroundColor = "#EEF3F8"
+secondaryBackgroundColor = "#FFFFFF"
+
+[browser]
+gatherUsageStats = false

@@ -1,0 +1,82 @@
+{
+  "mf": {
+    "recomputed_baseline": {
+      "recall@10": 0.06672332404557103,
+      "mrr@10": 0.05568475830561823,
+      "ndcg@10": 0.04444252610889245,
+      "hit@10": 0.13991586152804023,
+      "averagepopularity@10": 281.32614977361044
+    },
+    "recomputed_ddc": {
+      "recall@10": 0.07638700595808975,
+      "mrr@10": 0.06627746327713349,
+      "ndcg@10": 0.052171917523557904,
+      "hit@10": 0.15783093871439266,
+      "averagepopularity@10": 231.98260900566865
+    },
+    "reported_baseline": {
+      "recall@10": 0.0667,
+      "mrr@10": 0.0557,
+      "ndcg@10": 0.0444,
+      "hit@10": 0.1399,
+      "precision@10": 0.0167,
+      "map@10": 0.0272,
+      "averagepopularity@10": 281.3261
+    },
+    "reported_ddc": {
+      "recall@10": 0.0764,
+      "mrr@10": 0.0663,
+      "ndcg@10": 0.0522,
+      "hit@10": 0.1578,
+      "precision@10": 0.0192,
+      "map@10": 0.0326,
+      "averagepopularity@10": 231.9826
+    },
+    "pearson_proj_pop": 0.44193779271738876,
+    "pearson_proj_logpop": 0.5916152812773857,
+    "pearson_binned": 0.8724478556360821,
+    "alpha_negative_fraction": 0.5542494374105789,
+    "beta_positive_fraction": 0.9998921553825248,
+    "seconds": 43.62172198295593
+  },
+  "lightgcn": {
+    "recomputed_baseline": {
+      "recall@10": 0.08228770469591341,
+      "mrr@10": 0.07088429644380836,
+      "ndcg@10": 0.0563333969879807,
+      "hit@10": 0.16929302292416842,
+      "averagepopularity@10": 302.0234001212164
+    },
+    "recomputed_ddc": {
+      "recall@10": 0.09203005891704875,
+      "mrr@10": 0.08140606192564372,
+      "ndcg@10": 0.064054848891426,
+      "hit@10": 0.18809939748297622,
+      "averagepopularity@10": 304.03745677207746
+    },
+    "reported_baseline": {
+      "recall@10": 0.0823,
+      "mrr@10": 0.0709,
+      "ndcg@10": 0.0563,
+      "hit@10": 0.1693,
+      "precision@10": 0.0207,
+      "map@10": 0.0354,
+      "averagepopularity@10": 302.0227
+    },
+    "reported_ddc": {
+      "recall@10": 0.09203,
+      "mrr@10": 0.08141,
+      "ndcg@10": 0.06405,
+      "hit@10": 0.1881,
+      "precision@10": 0.02332,
+      "map@10": 0.04066,
+      "averagepopularity@10": 304.03796
+    },
+    "pearson_proj_pop": 0.5104528506269889,
+    "pearson_proj_logpop": 0.5731948609745381,
+    "pearson_binned": 0.9497650040946851,
+    "alpha_negative_fraction": 0.7110627008606001,
+    "beta_positive_fraction": 0.9996261386594195,
+    "seconds": 41.51494312286377
+  }
+}

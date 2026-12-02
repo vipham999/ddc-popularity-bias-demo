@@ -1,0 +1,24 @@
+{
+  "split_hash": "c07afdede7cf548973314b1dd88531c1311cff1310a7f9af786489333b1eef18",
+  "id_map_sha256": "c0924961114c71de1666659e8e67b48f9b29cf35e72aef6085b54c0e6aab221a",
+  "parts": {
+    "train": {
+      "n_interactions": 2675260,
+      "pair_sequence_sha256": "4c800a11fdbf1989124c178de30d135f68c6aa56df7ebb9b20ba1685ed394910"
+    },
+    "valid": {
+      "n_interactions": 334407,
+      "pair_sequence_sha256": "ccd0a3af26ab80134157360787c4dbb79c1baa2573cd5a0847dde1abe745fab6"
+    },
+    "test": {
+      "n_interactions": 334407,
+      "pair_sequence_sha256": "6f848e34eeb363ffe7269d64c0baa12bc62d3d59b45a5680efd7091e0a8ba3de"
+    }
+  },
+  "pair_overlap_counts": {
+    "train_valid": 0,
+    "train_test": 0,
+    "valid_test": 0
+  },
+  "record_split": "RS 0.8/0.1/0.1 global RO; same original records, no resampling"
+}

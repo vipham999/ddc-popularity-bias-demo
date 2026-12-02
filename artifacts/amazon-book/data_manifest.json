@@ -1,0 +1,51 @@
+{
+  "source": "https://drive.google.com/file/d/1zocCfVkbLczhIwChQWVWl5J-UkU4-5He/view",
+  "actual_download_source": "Google Drive via gdown",
+  "zip_sha256": "06032d2054e31c7b25de507c0365120840981225c8a5e7858eb83fb270f84e3d",
+  "zip_bytes": 682831717,
+  "zip_members": [
+    {
+      "name": "Amazon_Books/",
+      "bytes": 0,
+      "crc32": 0
+    },
+    {
+      "name": "Amazon_Books/Amazon_Books.item",
+      "bytes": 272223270,
+      "crc32": 880253784
+    },
+    {
+      "name": "Amazon_Books/Amazon_Books.inter",
+      "bytes": 1689808558,
+      "crc32": 690308263
+    }
+  ],
+  "dataset_check": {
+    "raw": {
+      "n_users": 10297355,
+      "n_items": 4446065,
+      "n_interactions": 29139329
+    },
+    "filtered": {
+      "n_users": 139089,
+      "n_items": 113175,
+      "n_interactions": 3344074
+    },
+    "padding_included": {
+      "n_users": 139090,
+      "n_items": 113176,
+      "n_interactions": 3344074
+    },
+    "source_member": "Amazon_Books/Amazon_Books.inter",
+    "max_timestamp": 1694657549017.0
+  },
+  "downloaded_at_utc": "2026-11-09T13:03:29.030976+00:00",
+  "dataset": "amazon-books-23",
+  "inter_file": "/kaggle/working/ddc_amazon/dataset/amazon-books-23/amazon-books-23.inter",
+  "inter_header": [
+    "user_id:token",
+    "item_id:token"
+  ],
+  "inter_sha256": "afd73477f1c60aaf3eb63a4c364e3f39cb8e6c683267b1c24811494870fd7154",
+  "preprocessing": "Chunked iterative 10-core on source records with original order and duplicates, then RecBole verification"
+}

@@ -1,0 +1,30 @@
+{
+  "test": {
+    "recall@10": 0.07505,
+    "mrr@10": 0.08521,
+    "ndcg@10": 0.05757,
+    "hit@10": 0.19034,
+    "precision@10": 0.023,
+    "map@10": 0.03511,
+    "averagepopularity@10": 409.95116
+  },
+  "best_valid": {
+    "recall@10": 0.0734,
+    "mrr@10": 0.08237,
+    "ndcg@10": 0.05599,
+    "hit@10": 0.18527,
+    "precision@10": 0.02223,
+    "map@10": 0.03418,
+    "averagepopularity@10": 411.97455
+  },
+  "best_epoch": 160,
+  "best_valid_mrr_at_10": 0.08237,
+  "epochs_trained": 215,
+  "termination": "early_stopped",
+  "run_status": "completed",
+  "signature": "4f7f7c84045f9b90b608c4bd727a367c3d96b64f20233fc53063b5d51543e2e2",
+  "split_hash": "c58a2a2a517bdd42b5d9881b7bc19e19e7717edac87c0762265106dfd1859c0f",
+  "checkpoint_sha256": "7c28d8864fc3a5fbd396d8bb32b3906952143b7c8649b307f9799187ab01b621",
+  "baseline_ckpt_sha256": "e6cd83a029740ceb0d1d6db8311c02d3b30e9e22adcc37f8dfa83430afcf86dc",
+  "epop_sha256": "a6b4918a88547c16bb4aa73ee18f8d6f71ca47efce76227dd01879fd96007334"
+}

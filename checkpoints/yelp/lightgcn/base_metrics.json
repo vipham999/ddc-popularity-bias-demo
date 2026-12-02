@@ -1,0 +1,28 @@
+{
+  "test": {
+    "recall@10": 0.0725,
+    "mrr@10": 0.0766,
+    "ndcg@10": 0.0534,
+    "hit@10": 0.1807,
+    "precision@10": 0.0216,
+    "map@10": 0.032,
+    "averagepopularity@10": 354.4565
+  },
+  "best_valid": {
+    "recall@10": 0.0709,
+    "mrr@10": 0.0743,
+    "ndcg@10": 0.0519,
+    "hit@10": 0.1766,
+    "precision@10": 0.0209,
+    "map@10": 0.0311,
+    "averagepopularity@10": 356.3769
+  },
+  "best_epoch": 930,
+  "best_valid_mrr_at_10": 0.0743,
+  "epochs_trained": 985,
+  "termination": "early_stopped",
+  "run_status": "completed",
+  "signature": "4f7f7c84045f9b90b608c4bd727a367c3d96b64f20233fc53063b5d51543e2e2",
+  "split_hash": "c58a2a2a517bdd42b5d9881b7bc19e19e7717edac87c0762265106dfd1859c0f",
+  "checkpoint_sha256": "e6cd83a029740ceb0d1d6db8311c02d3b30e9e22adcc37f8dfa83430afcf86dc"
+}

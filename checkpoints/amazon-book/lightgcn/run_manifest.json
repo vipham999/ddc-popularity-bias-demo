@@ -1,0 +1,260 @@
+{
+  "dataset": "amazon-books-23",
+  "signature": "75c233fdc6eaec116c2ee4b595e05a127651a281db2442aa2c7933f105c8ce57",
+  "environment": {
+    "python": "3.11.11",
+    "torch": "2.1.0+cu118",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.12.0",
+    "recbole": "1.2.1",
+    "gpu": "Tesla T4",
+    "cuda": "11.8",
+    "device": "cuda:0"
+  },
+  "split_hash": "c07afdede7cf548973314b1dd88531c1311cff1310a7f9af786489333b1eef18",
+  "rows_status": [
+    "completed",
+    "completed"
+  ],
+  "classification": "reimplementation on public processed data",
+  "generated_at_utc": "2026-11-09T18:00:31.971721+00:00",
+  "artifacts": {
+    "ddc_metrics.json": {
+      "bytes": 994,
+      "sha256": "d5e79638007b40fad8293a6fe0890959f42c23a42543c480b531c49e439fc8cb"
+    },
+    "base.pth": {
+      "bytes": 258358014,
+      "sha256": "73b3f462266962d72481cd161e72a9300b6ec067237c73c8db0960606917c2bb"
+    },
+    "results.csv": {
+      "bytes": 1413,
+      "sha256": "5cdaaeb9b045a60409de526bce32f767c5ffbd6fc3668371170d079f510859f9"
+    },
+    "environment.json": {
+      "bytes": 197,
+      "sha256": "9443bd1c83881c7d74d43a0cb547937ce16aef28cb9b62d9babc3450bb305db7"
+    },
+    "ddc.log": {
+      "bytes": 25485,
+      "sha256": "0eb87eae7525c746a31c03871cb15cf979492525d5193cb7bf70a61ef88e2e33"
+    },
+    "split_manifest.json": {
+      "bytes": 822,
+      "sha256": "9287def946ab19392344b3ce707c612735054764e558824c1c60897550ad2969"
+    },
+    "csr_timing.csv": {
+      "bytes": 188234,
+      "sha256": "146d0939f3266f1490ae844bf32cd6ec8c982c54b4887cac46a69f760a323af2"
+    },
+    "base_last.pth": {
+      "bytes": 258358104,
+      "sha256": "0ece365b1ae28b9ceacbd29d7376f99ef7bccc05625ff6b99e31d21a2d99eaee"
+    },
+    "csr_parity.json": {
+      "bytes": 518,
+      "sha256": "2656fa35438b424edc5a1e21c3d1bccd3051802d7a09f1086fb5cdd67697a5af"
+    },
+    "base_progress.json": {
+      "bytes": 112791,
+      "sha256": "e7f79462d2034169ce214a9877fb900304856ab59d53d4efecd986168ff5952a"
+    },
+    "comparison.xlsx": {
+      "bytes": 7505,
+      "sha256": "cce2554a2f3766de9bd3d1c8696270cf0164b9a3b8b7a35d1a87949f24a4fcf2"
+    },
+    "environment_history.jsonl": {
+      "bytes": 442,
+      "sha256": "b7f2d169aab16e99e7008323408c6ba13fd65aa12d16add778eee396c61e79de"
+    },
+    "ddc.pth": {
+      "bytes": 67956521,
+      "sha256": "d71096f6e9b923ee45be5853ce8fc3350e311a12c63725fe90c50e6f46ae995a"
+    },
+    "comparison.png": {
+      "bytes": 74414,
+      "sha256": "7975bf8d7eb04be983a1ac9666fbae67afcbaf0d6127059e226ab0241eccf3dc"
+    },
+    "env.txt": {
+      "bytes": 982,
+      "sha256": "96bbe4f7cc1d8cddeebb62ed87f2134dd14c655bb3a8235eb75ada5cad1d46e5"
+    },
+    "epop.log": {
+      "bytes": 624,
+      "sha256": "39edce6aad05a8adc2e6ed1d33d1ca6efbf5edf4428f578f9f7a29aef9c302ca"
+    },
+    "csr_timing.jsonl": {
+      "bytes": 319526,
+      "sha256": "0d61d5ec9b38c9efb5c214b32e055171ff96fd7e9db8e943684f8c0d8446a160"
+    },
+    "ddc_inference.pt": {
+      "bytes": 100189464,
+      "sha256": "d3a5f3d476e81b9360c08636a0793928166eef84c9a8df63799c24f8044f19aa"
+    },
+    "official_code.diff": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "commit.txt": {
+      "bytes": 41,
+      "sha256": "eeb94af5279ca6b5a1571be64317f930e1cc0c5e1dcc18a2740afc0752862592"
+    },
+    "locked_spec.json": {
+      "bytes": 748,
+      "sha256": "0dc8c35df321c32b78ee065a41f953e68ab22d375a74f86b8d2adcb351ec176e"
+    },
+    "invocation.json": {
+      "bytes": 249,
+      "sha256": "5c54b570aa9e1a1ef09a2d40ed88bbd8a2944453de6f361753fdda8e134d96b5"
+    },
+    "method_notes.json": {
+      "bytes": 1957,
+      "sha256": "e293eb64d14e8ea1e554d26c81633b169e8afe44090ae2ad824720d14506db7b"
+    },
+    "commands.jsonl": {
+      "bytes": 1465,
+      "sha256": "b7d2164b08b76056422c8b8574be88d4506b876c0970356acd616af5a4ae5c82"
+    },
+    "train_item_counts.npy": {
+      "bytes": 905536,
+      "sha256": "a57bbb332b75238b1d01e3b1ddc9f9e757889a19eae111c75172dc8b4073aadb"
+    },
+    "data_manifest.json": {
+      "bytes": 1490,
+      "sha256": "f33ee87b371b3c91d0312ee19d9e9ed97a914938c381950dc1c510dc0ca2c39e"
+    },
+    "csr_base_session.json": {
+      "bytes": 311,
+      "sha256": "41c89febd847ffe4b45a040962d1f3fec383cb130f1a197bfce4a7413a4b91aa"
+    },
+    "ddc_config.json": {
+      "bytes": 3532,
+      "sha256": "463b6e5d9549b8e907b052c69e9eb15d1849fa0e15e196644990e21751e7b13d"
+    },
+    "split_pairs.npz": {
+      "bytes": 18492030,
+      "sha256": "15762a9e43147dfc5a163b119dbf7a2f98d9ae6f62990f46f19b56b1b8f7d40c"
+    },
+    "ddc_qa.json": {
+      "bytes": 298,
+      "sha256": "63071f9bf48fe0a8b0ce3265f0590bf51f5a1901cedaceb4bea098398c9e1d80"
+    },
+    "base_metrics.json": {
+      "bytes": 801,
+      "sha256": "ccc85666e963290898e46cdcb67b0dd0f6b628a134c481df67209b57612712cb"
+    },
+    "ddc_progress.json": {
+      "bytes": 33990,
+      "sha256": "ec762e680e18a428a9cc30e22f34cbabc7993232d33e5357cf8be7d6b85f77bf"
+    },
+    "ddc_last.pth": {
+      "bytes": 67956808,
+      "sha256": "922f115039dc98161ec5efdd59bb11aedd8d1735684113f63e05a9937b12e584"
+    },
+    "options.json": {
+      "bytes": 354,
+      "sha256": "75db348129b7cedcac73bb2e143e195accce7cdb6e5207e0d33f34f8443c4b09"
+    },
+    "stats.json": {
+      "bytes": 448,
+      "sha256": "e33513b9e9434285c9118e071eed069375b9d5ece2163ff5348e556b83f2bd6b"
+    },
+    "id_map.json": {
+      "bytes": 7044566,
+      "sha256": "640b3b1f93baf1f959263d73d3655f0ddc878d6d21123227670c34d5d3dc7554"
+    },
+    "comparison.csv": {
+      "bytes": 553,
+      "sha256": "601f3bfbda773fe68dab2b8d0c0d607cd8fed35c8256e0bbcf6f2cbcf806b6ab"
+    },
+    "learned_alphas.npy": {
+      "bytes": 556488,
+      "sha256": "957afcbf5bf9d9c13ee2b3129c721aa9d00e165e8692b9c28ab8176a1a6ad64e"
+    },
+    "base.log": {
+      "bytes": 84728,
+      "sha256": "ee4c1678747b1b58702140c3aa8627435eb9329701485237faf92affd2312409"
+    },
+    "csr_ddc_session.json": {
+      "bytes": 311,
+      "sha256": "ded9169e5887d907787addd3c074addd91107d48a3d2c2a0efb4ecdf78ce9ae4"
+    },
+    "e_pop.json": {
+      "bytes": 1659,
+      "sha256": "32810b4618bcf7845fc20910562e8c89288a4fd600727f28b083b61e3ef5b888"
+    },
+    "learned_betas.npy": {
+      "bytes": 556488,
+      "sha256": "55f9c25f82981b6c19ed87325d1ed0eb5fd2f57099a5204a78703afe6213f962"
+    },
+    "metrics.csv": {
+      "bytes": 1413,
+      "sha256": "5cdaaeb9b045a60409de526bce32f767c5ffbd6fc3668371170d079f510859f9"
+    },
+    "session_status.json": {
+      "bytes": 1364,
+      "sha256": "332e27c8cc44f5903c9742e87e72550f360d474063de689fd05d63a6a3e82078"
+    },
+    "e_pop_meta.json": {
+      "bytes": 123768,
+      "sha256": "184d441609c8ace3fcdd63472421e83a62e6497793ec220869ded80ab75bcac3"
+    },
+    "csr_execution.json": {
+      "bytes": 740,
+      "sha256": "a696a51a899dfcbe11f851b85be1b2d1b388f74ba95e801d75b84fe9d4ca0515"
+    },
+    "base_config.json": {
+      "bytes": 3176,
+      "sha256": "07372fd547cd67d8a91896f6741535fb488ff96c888ad917bc856057f05df69d"
+    },
+    "source/ddc_amazon_csr.py": {
+      "bytes": 13286,
+      "sha256": "f1795a37605a50ca4fe4acd3987e371a5c49576f00ad2a8d516b07f7d9836ebd"
+    },
+    "source/LICENSE": {
+      "bytes": 1069,
+      "sha256": "17ff4c1ce46c9e733711f7ac64fdf9db357bec6e53628ab22bbafec0a745480b"
+    },
+    "source/lightgcn.py": {
+      "bytes": 4148,
+      "sha256": "94635d0817494a2618e1ab0803140cd3cb2c6a951046d7057fe3b1720a39e6b1"
+    },
+    "source/amazon_book_data.py": {
+      "bytes": 2965,
+      "sha256": "246fa863d7e4ccd13ae0c78e283c9e7ce038d32611296e1e1b0145b374953e76"
+    },
+    "source/ddc_amazon_pipeline.py": {
+      "bytes": 43016,
+      "sha256": "ffbc7e63f7ec8590b880fafe2f0f02385d2028865a945715cb5d16706987448d"
+    },
+    "source/lightgcnddc.py": {
+      "bytes": 25184,
+      "sha256": "aa8d4d5d715689b729291ac5067fbe4d6d8b7b8fd6576b6eb886c84dff8756f4"
+    },
+    "source/README.md": {
+      "bytes": 8030,
+      "sha256": "114cf3e357b84b93eec5c8b5f70ce61b9441be157b2e6fc63be099bdde06539a"
+    },
+    "source/get_e_pop.ipynb": {
+      "bytes": 26858,
+      "sha256": "a4a859cbc70ef0d573e2e6a2a17021bb9fa08fcb75d0182387b7d68b5631bd6d"
+    }
+  },
+  "execution_extension": {
+    "policy": {
+      "version": "csr-baseline-v1",
+      "extension_sha256": "f1795a37605a50ca4fe4acd3987e371a5c49576f00ad2a8d516b07f7d9836ebd",
+      "original_runner_sha256": "ffbc7e63f7ec8590b880fafe2f0f02385d2028865a945715cb5d16706987448d",
+      "baseline_sparse_backend": "csr",
+      "other_stages_backend": "original",
+      "parity_rtol": 0.0001,
+      "parity_atol": 1e-07
+    },
+    "policy_signature": "44eb811b3a5242b6bbeca3c485632240ce5cc4321c1aa3c0c0e7343652e60456",
+    "original_signature": "75c233fdc6eaec116c2ee4b595e05a127651a281db2442aa2c7933f105c8ce57",
+    "inherited_checkpoints": {},
+    "created_at_utc": "2026-11-09T03:56:19.821200+00:00",
+    "classification": "Amazon Books with CSR baseline kernels; numerical trajectory may differ."
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "dataset": "yelp-2021",
+  "signature": "4f7f7c84045f9b90b608c4bd727a367c3d96b64f20233fc53063b5d51543e2e2",
+  "environment": {
+    "python": "3.11.11",
+    "torch": "2.1.0+cu118",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "scipy": "1.12.0",
+    "recbole": "1.2.1",
+    "gpu": "Tesla T4",
+    "cuda": "11.8",
+    "device": "cuda:0"
+  },
+  "split_hash": "c58a2a2a517bdd42b5d9881b7bc19e19e7717edac87c0762265106dfd1859c0f",
+  "rows_status": [
+    "paused_or_pending",
+    "paused_or_pending"
+  ],
+  "classification": "reimplementation on public processed data",
+  "generated_at_utc": "2026-11-02T13:40:34.613402+00:00",
+  "artifacts": {
+    "csr_timing.jsonl": {
+      "bytes": 45313,
+      "sha256": "9dd785d5e73b70e923dedb4df21a04dba947bbdef9f15199c5a32beff900e790"
+    },
+    "base.log": {
+      "bytes": 88871,
+      "sha256": "1930a83eb6b67d4db591fc9e19f65ab3bd2df391448f754bb3a9f0a0ddeff9b7"
+    },
+    "base_progress.json": {
+      "bytes": 114662,
+      "sha256": "905dab3de6ba8418ed7d1848ff74c09dbe670c9345c54badbc23d6ed9786b6e6"
+    },
+    "comparison.xlsx": {
+      "bytes": 7254,
+      "sha256": "0536599984f8fcd2079ad9c09c0c151674e2c2e8d9cbd0c99e07991c8972f7ad"
+    },
+    "metrics.csv": {
+      "bytes": 1301,
+      "sha256": "e1dcd39e98d51838b0bc9bdc03466a4827c6e41891f1df25c484027ad155d336"
+    },
+    "commands.jsonl": {
+      "bytes": 2210,
+      "sha256": "97f667ec699c67db811b675faab55753a726d6aaf4649885d77390f8f28a47e9"
+    },
+    "base_last.pth": {
+      "bytes": 157241880,
+      "sha256": "0570511f4a0b2a3aef29bb4d16a0b9b7ea683b48bd415a8b2c5b9a00dca4df60"
+    },
+    "method_notes.json": {
+      "bytes": 1957,
+      "sha256": "e293eb64d14e8ea1e554d26c81633b169e8afe44090ae2ad824720d14506db7b"
+    },
+    "options.json": {
+      "bytes": 366,
+      "sha256": "4c669de29e7d42a6f9a57293356a354fe981f88741484eca4e1dcf83d2f2f467"
+    },
+    "comparison.csv": {
+      "bytes": 300,
+      "sha256": "e27cc964edb0f6261625c1432a2af040d1c9ce3d89ba518863ce6eaecbf28a2e"
+    },
+    "invocation.json": {
+      "bytes": 228,
+      "sha256": "b34cb675dde1ff0854fbd8838751f9cec74a7c53f039e9efe8fbf4839b439b4f"
+    },
+    "id_map.json": {
+      "bytes": 6140796,
+      "sha256": "333eb6943823ffe6c9e0386875274ab9509114f788df35c827a8af245816dafd"
+    },
+    "environment.json": {
+      "bytes": 197,
+      "sha256": "9443bd1c83881c7d74d43a0cb547937ce16aef28cb9b62d9babc3450bb305db7"
+    },
+    "split_pairs.npz": {
+      "bytes": 20954245,
+      "sha256": "53ccce6ddc627c668301a1a6fbb53f12a161eea265b9fac5910518942872b958"
+    },
+    "base_config.json": {
+      "bytes": 3162,
+      "sha256": "955b9ace1572a2d49364ba9d31b9a055f5c94b5143977493c32bb944b7951ed7"
+    },
+    "csr_base_session.json": {
+      "bytes": 311,
+      "sha256": "6e29cf1c6c6e9d505a2027c947dab093e9c6afa239c2d006d58538b46f591e46"
+    },
+    "results.csv": {
+      "bytes": 1301,
+      "sha256": "e1dcd39e98d51838b0bc9bdc03466a4827c6e41891f1df25c484027ad155d336"
+    },
+    "environment_history.jsonl": {
+      "bytes": 884,
+      "sha256": "a585d3c3a202f5c5c3409d222c504fc4a2f3963bbfbe67e4d7ed3b2e1b305de6"
+    },
+    "csr_execution.json": {
+      "bytes": 1043,
+      "sha256": "4685edbb24c735ebc7c44df8c8abad8e24c4e02528e8083a2a2a3548ce12b5b2"
+    },
+    "locked_spec.json": {
+      "bytes": 742,
+      "sha256": "f5b94e0cfb48281501680e9676122efa67f5cc165c41827d25709336c3afceaa"
+    },
+    "base.pth": {
+      "bytes": 209643516,
+      "sha256": "e83297fcd90afc6ecdc2f8611d34b704f7ff23025dffa1e63abf61aa5930efa1"
+    },
+    "data_manifest.json": {
+      "bytes": 1450,
+      "sha256": "27c65cdeb183ff796f8df35bfe02237b24523ba6ee0b8cbcedc01a7616ba40c7"
+    },
+    "split_manifest.json": {
+      "bytes": 833,
+      "sha256": "03a307431c3f746430fd5578bad3d9144142666f1cd0029d0f0a9d1ac676c47b"
+    },
+    "stats.json": {
+      "bytes": 446,
+      "sha256": "177f9e99bca4310e169edd7157a12d4f4acbc3d46bfe0d93c15f794c5016fb07"
+    },
+    "official_code.diff": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "commit.txt": {
+      "bytes": 41,
+      "sha256": "eeb94af5279ca6b5a1571be64317f930e1cc0c5e1dcc18a2740afc0752862592"
+    },
+    "csr_parity.json": {
+      "bytes": 518,
+      "sha256": "6c9f9c0f3e5eeba93d93f9337ce0b3c94e58292962bc1321553269cb812c767d"
+    },
+    "env.txt": {
+      "bytes": 982,
+      "sha256": "5118a76b02fe5d49e42bb4802f29576ee57015c5c33d6488dabae0cdcbbb74ed"
+    },
+    "source/lightgcnddc.py": {
+      "bytes": 25184,
+      "sha256": "aa8d4d5d715689b729291ac5067fbe4d6d8b7b8fd6576b6eb886c84dff8756f4"
+    },
+    "source/README.md": {
+      "bytes": 8030,
+      "sha256": "114cf3e357b84b93eec5c8b5f70ce61b9441be157b2e6fc63be099bdde06539a"
+    },
+    "source/ddc_yelp_csr.py": {
+      "bytes": 13319,
+      "sha256": "fac34eaf8ca3b34c9f19c34495d77379ef56bd7263128aec73e3904fb8598c50"
+    },
+    "source/lightgcn.py": {
+      "bytes": 4148,
+      "sha256": "94635d0817494a2618e1ab0803140cd3cb2c6a951046d7057fe3b1720a39e6b1"
+    },
+    "source/LICENSE": {
+      "bytes": 1069,
+      "sha256": "17ff4c1ce46c9e733711f7ac64fdf9db357bec6e53628ab22bbafec0a745480b"
+    },
+    "source/ddc_yelp_pipeline.py": {
+      "bytes": 41978,
+      "sha256": "dfbd732a81367cf5b44941307b8692dc25862eaeaac077f5b9c51844aed50610"
+    },
+    "source/get_e_pop.ipynb": {
+      "bytes": 26858,
+      "sha256": "a4a859cbc70ef0d573e2e6a2a17021bb9fa08fcb75d0182387b7d68b5631bd6d"
+    },
+    "csr_timing.csv": {
+      "bytes": 26715,
+      "sha256": "fbf8d7733d5c22b90dd66d50f880534074453452fe05605762aaaeabe8927a22"
+    }
+  },
+  "execution_extension": {
+    "policy": {
+      "version": "csr-baseline-v1",
+      "extension_sha256": "fac34eaf8ca3b34c9f19c34495d77379ef56bd7263128aec73e3904fb8598c50",
+      "original_runner_sha256": "dfbd732a81367cf5b44941307b8692dc25862eaeaac077f5b9c51844aed50610",
+      "baseline_sparse_backend": "csr",
+      "other_stages_backend": "original",
+      "parity_rtol": 0.0001,
+      "parity_atol": 1e-07
+    },
+    "policy_signature": "4481d9805865176523ec4b1e4e7190e25a5f28760ea6d57975956ac5b4af5d1f",
+    "original_signature": "4f7f7c84045f9b90b608c4bd727a367c3d96b64f20233fc53063b5d51543e2e2",
+    "inherited_checkpoints": {
+      "base.pth": {
+        "sha256": "4b8668ec3b5be2fb4a64131f5d76ee46de77aeb12b792a92fc743e07762ff58b",
+        "completed_epoch": 590
+      },
+      "base_last.pth": {
+        "sha256": "f10e9a1109eb796776bb323eb2d17709d4d202b8d0567866760d777ce76ce204",
+        "completed_epoch": 591
+      }
+    },
+    "created_at_utc": "2026-11-02T11:09:29.352494+00:00",
+    "classification": "Continuation of the original run with CSR baseline kernels; numerical trajectory may differ."
+  }
+}

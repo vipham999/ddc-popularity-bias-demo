@@ -1,0 +1,13 @@
+# Môi trường & file rác
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# File lớn (> giới hạn 100MB của GitHub) — tải riêng, xem README
+checkpoints/**/*.pth
+checkpoints/**/*.pt
+demo_app/cache/*.npz
+
+# Dữ liệu Yelp: điều khoản Yelp Open Dataset không cho phát hành lại
+artifacts/yelp/

@@ -1,0 +1,45 @@
+{
+  "stage": "ddc",
+  "valid": {
+    "recall@10": 0.08681,
+    "mrr@10": 0.07081,
+    "ndcg@10": 0.0587,
+    "hit@10": 0.15918,
+    "precision@10": 0.01783,
+    "map@10": 0.03843,
+    "averagepopularity@10": 1586.13864
+  },
+  "test": {
+    "recall@10": 0.08772,
+    "mrr@10": 0.07245,
+    "ndcg@10": 0.05991,
+    "hit@10": 0.16026,
+    "precision@10": 0.018,
+    "map@10": 0.03954,
+    "averagepopularity@10": 1557.52516
+  },
+  "best_epoch_zero_based": 309,
+  "checkpoint": "/kaggle/working/KDD-DDC-restored/experiments/tmall-lightgcn-s2020-001/artifacts/ddc/best.pth",
+  "started_unix": 1794686393.159166,
+  "completed_unix": 1794699388.6712885,
+  "runtime_seconds": 12995.51212310791,
+  "rss_bytes_at_end": 2864713728,
+  "peak_cuda_bytes": 397414400,
+  "smoke_test": false,
+  "evaluation": {
+    "split": {
+      "RS": [
+        0.8,
+        0.1,
+        0.1
+      ]
+    },
+    "order": "RO",
+    "group_by": "none",
+    "mode": {
+      "valid": "full",
+      "test": "full"
+    }
+  },
+  "seed": 2020
+}

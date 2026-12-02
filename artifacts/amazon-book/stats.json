@@ -1,0 +1,23 @@
+{
+  "filtered": {
+    "n_users": 139089,
+    "n_items": 113175,
+    "n_interactions": 3344074
+  },
+  "padding_included": {
+    "n_users": 139090,
+    "n_items": 113176
+  },
+  "paper": {
+    "n_users": 139090,
+    "n_items": 113176,
+    "n_interactions": 3344074
+  },
+  "delta_from_paper": {
+    "n_users": -1,
+    "n_items": -1,
+    "n_interactions": 0
+  },
+  "matches_paper": true,
+  "classification": "reimplementation on public processed data"
+}
